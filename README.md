@@ -72,4 +72,6 @@ without that press, and nothing about you or your game is sent.
 
 Free to use and to share as it is. Please do not edit it or upload it under another name.
 
+The window uses the Poppins typeface, under the [SIL Open Font License](https://openfontlicense.org).
+
 <sub>Made by SeeSeal</sub>
