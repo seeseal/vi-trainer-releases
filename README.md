@@ -23,27 +23,34 @@ and run `VITrainer.exe`. Nothing to install on Windows 10 or 11.
 - **No reload** - the magazine stays full.
 - **Unlimited ammo** - spare rounds do not run down.
 
+**Teleport** (new in 1.14.0)
+- **Teleport to marker** - set a destination on the game's map, then press the button: you are moved there, once.
+  The tab shows the marker and how far away it is.
+- **Go back** returns you to where you stood before the last jump.
+- Works on foot; vehicles and mission cutscenes are untested, and jumping in the middle of a mission can skip its steps.
+  A marker on water, a rooftop or a steep hill can drop you: turn on Unlimited health first.
+
 **Money**
 - See, set, add to or lock the cash in Jason's wallet, Lucia's wallet, Buckme and Family Savings.
-- **Fill all** tops up every place at once.
+- **Fill all** (Ctrl+Alt+F, or the tray menu) tops up every place at once.
 - Amounts stay inside the game's own limits, because the game refuses purchases and ATM use when a place holds too much:
   $20,000 per wallet, and up to $500,000 each in Buckme and savings, depending on how far the story is.
 
 ## Planned
 
-These are greyed out in the window until they are built, one at a time. Max strength and Max cardio are being worked on now.
+These are marked **Soon** in the window until they are built, one at a time.
 
 - **Player:** God mode, Unlimited stamina, Unlimited breath, Unlimited focus, Super speed, Super jump
 - **Stats:** Max strength, Max cardio, Max focus, No stat decay, Body fat, Muscle
 - **Vehicles:** Vehicle god mode, Repair vehicle
-- **Teleport:** Teleport to waypoint, Key locations
+- **Teleport:** Key locations
 
 ## Use
 
 1. Start the game and load your save.
 2. Run `VITrainer.exe`. It finds the running game by itself within about 10 seconds. If the game was started as
    administrator, start the trainer the same way.
-3. Turn on the switches you want. They all start off each time the trainer opens.
+3. Pick a tab at the top and turn on the switches you want. They all start off each time the trainer opens.
 4. For money, type an amount and press **Set**, use the **+** buttons, or switch **Lock** on.
 
 | Hotkey | Does |
@@ -57,8 +64,8 @@ Hotkeys work while the game has the keyboard. Minimising sends the trainer to th
 
 ## Updates
 
-When it opens, the trainer asks GitHub whether there is a newer release. If so an **Update** button appears at the top;
-pressing it downloads the new version and reopens the trainer, with every switch back to off. Nothing is installed
+When it opens, the trainer asks GitHub whether there is a newer release. If so the version box at the bottom left offers
+the update; pressing it downloads the new version and reopens the trainer, with every switch back to off. Nothing is installed
 without that press, and nothing about you or your game is sent.
 
 ## Good to know
